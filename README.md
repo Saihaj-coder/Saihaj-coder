@@ -1,85 +1,23 @@
-![logo](https://img.pikbest.com/background/20220119/ai-artificial-intelligence-starry-sky-portrait-blue-technology-banner_6231445.jpg!w700wp)
-<h1 align="center">Hi 👋, I'm Saihajpreet Singh</h1>
-<h3 align="center">A Data Science Enthusiast!</h3>
-<h3 align="center">MS in Data Science Student @ University of Michigan, Ann Arbor</h3>
+# Saihajpreet Singh
 
-<img align="right" alt="coding" width="300" src="https://img.freepik.com/free-vector/hacker-operating-laptop-cartoon-icon-illustration-technology-icon-concept-isolated-flat-cartoon-style_138676-2387.jpg?w=360">
+I'm a master's student in Data Science at the University of Michigan, Ann Arbor, where I teach weekly R labs for Applied Statistical Methods II. My work spans statistical inference, 3D computer vision, and multimodal learning.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=saihaj-coder&label=Profile%20views&color=0e75b6&style=flat" alt="saihaj-coder" /> </p>
+[LinkedIn](https://www.linkedin.com/in/saihajpreet-singh-294067233/) · [Google Scholar](https://scholar.google.com/citations?user=s9rzTjUAAAAJ)
 
-- 💻 Ask me about **Machine Learning, Deep Learning, Computer Vision, Multimodal AI, Generative AI**
-- ⚡ Fun fact **I am funny 😅**
+## Statistical modeling
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/saihajpreet-singh-294067233" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="saihajpreet-singh-294067233" height="30" width="40" /></a>
-</p>
+**London measles — stochastic time-series modeling.** Compared school-calendar and Fourier models of seasonality using 730 weekly measles counts from London. Estimated the Fourier coefficients of a stochastic SEIR state-space model with iterated filtering, then evaluated both models with bootstrap particle filtering in JAX. The school-calendar model had the higher estimated likelihood. [Report](https://github.com/Saihaj-coder/STATS_531_London_Measles_POMP_Analysis/blob/main/report/blinded.pdf) · [Code](https://github.com/Saihaj-coder/STATS_531_London_Measles_POMP_Analysis)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
+**Austin micromobility — regression and statistical inference.** Modeled trip duration across 438,326 bike and scooter rides in R. Used distance-by-vehicle interactions to estimate how duration scaled with distance for each vehicle type and Fourier terms to capture daily travel patterns. Compared models using AIC, BIC, and held-out prediction error. Used HC3 standard errors for inference and Cook’s distance to identify influential rides. [Analysis and figures](https://github.com/Saihaj-coder/Austin_Micromobility_Statistical_Analysis/blob/main/report/REPORT.md) · [R code](https://github.com/Saihaj-coder/Austin_Micromobility_Statistical_Analysis/tree/main/R)
 
-<!-- Programming Languages -->
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
+## Computer vision and machine learning
 
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
+**All, At Once — multimodal 3D registration.** Built a pipeline to register photographs and architectural drawings of the Barcelona Pavilion in a common metric coordinate system. Recovered 80 camera poses and a sparse 3D point cloud with structure from motion (SfM) and bundle adjustment in COLMAP. Matched wall segments to register 2D plans, aligned the 3D reconstruction to the floor plan with a similarity transform, and estimated a perspective sketch’s viewpoint from 2D–3D landmark correspondences using OpenCV’s Perspective-n-Point (PnP) solver. [Explore the 3D viewer](https://saihaj-coder.github.io/ALL-AT-ONCE/) · [Code](https://github.com/Saihaj-coder/ALL-AT-ONCE)
 
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> 
+**SignalPulse AI — agentic RAG for federal documents.** Built the Python ingestion pipeline and Neo4j knowledge graph for an agentic retrieval-augmented generation (RAG) system that answers questions about federal documents. Indexed passages with BGE embeddings and linked extracted entities to their source text. A LangGraph ReAct agent selects among vector search, full-text search, and graph traversal to generate answers with citations. [Architecture and code](https://github.com/Saihaj-coder/SignalPulse_AI)
 
-<a href="https://www.r-project.org/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="r" width="40" height="40"/> </a> 
+**MuSiC — multitask vision-language modeling.** Developed a multitask vision-language model to classify sentiment and emotion jointly in English and Hindi–English memes. Paired CLIP image embeddings with transformer representations of text extracted by OCR and compared concatenation, cross-attention, and gated fusion. In the CLIP–BERT experiments, cross-attention achieved higher F1 scores than concatenation. [Experiments](https://github.com/Saihaj-coder/MuSiC)
 
-<a href="https://www.mathworks.com/products/matlab.html" target="_blank" rel="noreferrer"> 
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> 
+## Publication
 
-<!-- Frameworks & Libraries -->
-<a href="https://pytorch.org/" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> 
-
-<a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> 
-
-<a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> 
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> 
-
-<a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> 
-<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> 
-
-<a href="https://matplotlib.org/" target="_blank" rel="noreferrer"> 
-<img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" alt="matplotlib" width="40" height="40"/> </a> 
-
-<a href="https://numpy.org/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a> 
-
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> 
-
-<a href="https://opencv.org/" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> 
-
-<a href="https://www.nltk.org/" target="_blank" rel="noreferrer"> 
-<img src="https://static.javatpoint.com/tutorial/nltk/images/nltk-tutorial.png" alt="nltk" width="40" height="40"/> </a> 
-
-<a href="https://huggingface.co/" target="_blank" rel="noreferrer"> 
-<img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="huggingface" width="40" height="40"/> </a> 
-
-<!-- Frameworks and Web -->
-<a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> 
-<img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> 
-
-<!-- Tools & Platforms -->
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-
-<a href="https://jupyter.org/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="jupyter" width="40" height="40"/> </a> 
-
-<a href="https://colab.research.google.com/" target="_blank" rel="noreferrer"> 
-<img src="https://colab.research.google.com/img/colab_favicon_256px.png" alt="colab" width="40" height="40"/> </a> 
-
-<a href="https://www.latex-project.org/" target="_blank" rel="noreferrer"> 
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/92/LaTeX_logo.svg" alt="latex" width="40" height="40"/> </a> 
-
-</p>
+Chhavi Dhiman, **Saihajpreet Singh**, and Satyam Mohan. *Enhancing memes analysis with multi-task multimodal M²CLIP-SEmoNet architecture*. Signal Processing: Image Communication, 2026. [Paper](https://doi.org/10.1016/j.image.2026.117526)
